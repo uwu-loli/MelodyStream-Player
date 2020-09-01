@@ -1,0 +1,8 @@
+{
+  "name": "MelodyStream-Player",
+  "original_name": "music-bot-2020",
+  "type": "music",
+  "stack": "Discord.js 12, ytdl-core, ffmpeg, opus",
+  "year": "2020",
+  "description": "Музыкальный бот с поддержкой YouTube и SoundCloud"
+}
